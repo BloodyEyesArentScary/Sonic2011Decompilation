@@ -333,7 +333,7 @@ if (missingSounds.Count > 0)
 var errorsList = errorsThrown.OrderBy(x => x).ToList();
 if (errorsList.Count > 0)
 {
-	string str = string.Join("\n", errorsThrown.Take(20));
+	string str = string.Join("\n", errorsList.Take(20));
 	finalMessage += $"\n\nSome errors happened while exporting. These were probably my fault.\n\n{str}";
 }
 

@@ -615,7 +615,7 @@ static int skipProcess(const wchar_t* name)
 		L"dllhost.exe",
 		L"smartscreen.exe",
 		L"wineserver.exe",
-		L"winedevice.exe"
+		L"winedevice.exe",
 		L"services.exe",
 		L"explorer.exe",
 		L"plugplay.exe",
